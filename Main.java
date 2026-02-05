@@ -12,6 +12,7 @@ public class Main {
                 suma = suma + i;
             }
         }
+	System.out.println("Modificacion");
         System.out.println("La suma dels nombres primers de l'1 al 100 és: " + suma);
     }
 }
